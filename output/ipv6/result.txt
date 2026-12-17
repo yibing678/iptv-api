@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-16 12:45:13,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-18 00:25:01,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -9,6 +9,7 @@ CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3$订阅源
+CCTV-4,http://cdn5.163189.xyz/163189/cctv4$订阅源
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
@@ -29,6 +30,10 @@ CCTV-17,http://cdn5.163189.xyz/163189/cctv17$订阅源
 CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 
 📡卫视频道,#genre#
+浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
+浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8$订阅源
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8$订阅源
 湖北卫视,http://go.kdsvip.top/ysp/hubws$订阅源
@@ -52,6 +57,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 山西卫视,http://go.kdsvip.top/ysp/sxiws$订阅源
 陕西卫视,http://go.kdsvip.top/ysp/sxws$订阅源
 三沙卫视,http://go.kdsvip.top/ysp/ssws$订阅源
+三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
+三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 天津卫视,http://go.kdsvip.top/ysp/tjws$订阅源
 西藏卫视,http://go.kdsvip.top/ysp/xzws$订阅源
 新疆卫视,http://go.kdsvip.top/ysp/xjws$订阅源
