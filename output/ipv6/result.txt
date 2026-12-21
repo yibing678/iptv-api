@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-19 23:28:50,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-22 03:46:05,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -8,6 +8,8 @@ CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za$订阅源
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za$订阅源
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3$订阅源
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4$订阅源
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
@@ -32,8 +34,6 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 📡卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8$订阅源
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8$订阅源
 北京卫视,http://go.kdsvip.top/ysp/bjws$订阅源
@@ -62,6 +62,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8$订阅源
 天津卫视,http://go.kdsvip.top/ysp/tjws$订阅源
+天津卫视,https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8$订阅源
+天津卫视,https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8$订阅源
 西藏卫视,http://go.kdsvip.top/ysp/xzws$订阅源
 新疆卫视,http://go.kdsvip.top/ysp/xjws$订阅源
 云南卫视,http://go.kdsvip.top/ysp/wnws$订阅源
