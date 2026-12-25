@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-24 01:08:15,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-26 01:11:39,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -8,8 +8,6 @@ CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
-CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za$订阅源
-CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za$订阅源
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3$订阅源
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4$订阅源
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
@@ -17,6 +15,7 @@ CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
 CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
 CCTV-8,http://go.kdsvip.top/ysp/cctv8$订阅源
+CCTV-11,http://go.kdsvip.top/ysp/cctv11$订阅源
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12$订阅源
 CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
 CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
@@ -24,6 +23,7 @@ CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
 CCTV-13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8$订阅源
 CCTV-13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8$订阅源
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14$订阅源
+CCTV-14,http://go.kdsvip.top/ysp/cctv14$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8#rtsp://103.251.96.71/PLTV/88888888/224/3221225783/10000100000000060000000000726027_0.smil?icpid=SSPID&amp;accounttype=1&amp;limitflux=-1&amp;limitdur=-1&amp;accountinfo=:20240213104135$订阅源
 CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
 CCTV-16,http://cdn5.163189.xyz/163189/cctv16$订阅源
@@ -32,8 +32,6 @@ CCTV-17,http://cdn5.163189.xyz/163189/cctv17$订阅源
 CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 
 📡卫视频道,#genre#
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8$订阅源
